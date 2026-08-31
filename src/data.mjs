@@ -116,7 +116,7 @@ export const work = [
     idx: '02',
     year: '2026',
     client: 'Coffee Wizard — Mansoura & Alexandria',
-    href: WORKS + '/coffee-wizard/',
+    href: WORKS + '/coffee-wizard/index.html',
     live: true,
     title: 'A printed menu turned into the whole website',
     outcome:
