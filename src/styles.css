@@ -1138,231 +1138,7 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   13. Brands
-   -------------------------------------------------------------------------- */
-
-.brands__lede {
-  margin-bottom: clamp(38px, 4.4vw, 64px);
-  max-width: 62ch;
-  font: 300 clamp(16px, 1.24vw, 19px) / 1.6 var(--sans);
-  color: var(--text-3);
-  text-wrap: pretty;
-}
-
-.panel {
-  display: block;
-  border: 1px solid var(--line-strong);
-  border-radius: 4px;
-  transition: transform 0.45s var(--ease), border-color 0.45s var(--ease);
-}
-
-.panel:hover {
-  transform: translateY(-6px);
-  border-color: var(--ac);
-  color: inherit;
-}
-
-.panel__arrow {
-  font-size: 19px;
-  line-height: 1;
-  opacity: 0.3;
-  transition: transform 0.4s ease, opacity 0.4s ease, color 0.4s ease;
-}
-
-.panel:hover .panel__arrow {
-  opacity: 1;
-  color: var(--ac);
-  transform: translate(3px, -3px);
-}
-
-/* Feature panel — QX Media */
-
-.feature {
-  padding: clamp(26px, 3vw, 52px);
-  background: var(--bone-2);
-  margin-bottom: clamp(28px, 3.4vw, 52px);
-}
-
-.feature__grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
-  gap: clamp(28px, 4vw, 72px);
-  align-items: start;
-}
-
-.feature__head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: clamp(26px, 3vw, 44px);
-}
-
-.feature__eyebrow {
-  font: 500 11px/1 var(--mono);
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--ac-ink);
-}
-
-.feature__name {
-  margin-bottom: 16px;
-  font: 500 clamp(30px, 3.4vw, 50px) / 1 var(--sans);
-  letter-spacing: -0.042em;
-}
-
-.feature__body {
-  margin-bottom: 22px;
-  max-width: 46ch;
-  font: 300 clamp(15px, 1.12vw, 17.5px) / 1.6 var(--sans);
-  color: var(--text-3);
-  text-wrap: pretty;
-}
-
-.feature__stats-label {
-  font: 400 9.5px/1 var(--mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--meta-2);
-  margin-bottom: 16px;
-}
-
-.feature__stats {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 clamp(18px, 2vw, 30px);
-  border-bottom: 1px solid var(--line-strong);
-}
-
-.feature__stat {
-  border-top: 1px solid var(--line-strong);
-  padding: 18px 0 20px;
-}
-
-.feature__stat-v {
-  font: 500 clamp(24px, 2.4vw, 34px) / 1 var(--sans);
-  letter-spacing: -0.035em;
-}
-
-.feature__stat-k {
-  margin-top: 9px;
-  font: 400 9.5px/1.5 var(--mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--meta-2);
-}
-
-.feature__meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 22px;
-  margin-top: 20px;
-  font: 400 9.5px/1 var(--mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--meta-2);
-}
-
-.feature__note {
-  margin-top: 16px;
-  font: 300 13.5px/1.55 var(--sans);
-  color: var(--text-3);
-}
-
-/* Collection */
-
-.collection__head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-  padding-bottom: 18px;
-  margin-bottom: clamp(16px, 1.6vw, 26px);
-  border-bottom: 1px solid var(--line-strong);
-}
-
-.collection__title {
-  font: 500 clamp(22px, 2.2vw, 32px) / 1 var(--sans);
-  letter-spacing: -0.035em;
-}
-
-.collection__meta {
-  font: 400 9.5px/1 var(--mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--meta-2);
-}
-
-.collection__grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(272px, 1fr));
-  gap: clamp(16px, 1.6vw, 26px);
-}
-
-.card {
-  padding: clamp(24px, 2.4vw, 34px);
-  background: var(--ink);
-  color: var(--d-text);
-  /* Column so the domain rule pins to the floor and the three cards line up
-     however unevenly the copy above it wraps. */
-  display: flex;
-  flex-direction: column;
-}
-
-.card__head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  margin-bottom: clamp(30px, 4vw, 60px);
-}
-
-.card__eyebrow {
-  font: 500 10.5px/1 var(--mono);
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--d-meta);
-}
-
-.card__arrow {
-  font-size: 17px;
-  opacity: 0.35;
-}
-
-.card__mark {
-  font: 600 clamp(26px, 2.6vw, 36px) / 1 var(--sans);
-  letter-spacing: -0.04em;
-  margin-bottom: 16px;
-}
-
-.card__mark-accent {
-  color: var(--ac);
-}
-
-.card__body {
-  margin-bottom: 22px;
-  font: 300 14.5px/1.6 var(--sans);
-  color: var(--d-body);
-  text-wrap: pretty;
-}
-
-.card__tags {
-  margin-bottom: 20px;
-}
-
-.card__domain {
-  margin-top: auto;
-  padding-top: 16px;
-  border-top: 1px solid var(--d-line-soft);
-  font: 400 9.5px/1 var(--mono);
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--d-meta);
-}
-
-/* --------------------------------------------------------------------------
-   14. Method
+   13. Method
    -------------------------------------------------------------------------- */
 
 .process {
@@ -1402,7 +1178,7 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   15. About
+   14. About
    -------------------------------------------------------------------------- */
 
 .about__grid {
@@ -1604,7 +1380,7 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   16. Contact
+   15. Contact
    -------------------------------------------------------------------------- */
 
 .contact {
@@ -1754,7 +1530,7 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   17. Footer
+   16. Footer
    -------------------------------------------------------------------------- */
 
 .footer {
@@ -1794,7 +1570,7 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   18. Scroll choreography
+   17. Scroll choreography
    Elements are visible by default; JS opts them into the hidden state only
    when it can also observe them back in. No JS, no missing content.
    -------------------------------------------------------------------------- */
@@ -1851,7 +1627,7 @@ button {
 }
 
 /* --------------------------------------------------------------------------
-   19. Responsive
+   18. Responsive
    -------------------------------------------------------------------------- */
 
 @media (max-width: 1100px) {
@@ -2019,11 +1795,6 @@ button {
     gap: clamp(18px, 3.4vw, 44px);
   }
 
-  .feature__grid {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr);
-    gap: clamp(20px, 3.4vw, 40px);
-  }
-
   .about__grid {
     grid-template-columns: minmax(0, 0.66fr) minmax(0, 1fr);
     gap: clamp(20px, 3.4vw, 44px);
@@ -2060,10 +1831,6 @@ button {
   /* The plate is 4:5 — unconstrained that is more than a screen of diagram. */
   .figure__plate {
     max-height: 58svh;
-  }
-
-  .collection__grid {
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   }
 }
 
@@ -2206,23 +1973,6 @@ button {
     font-size: 15px;
   }
 
-  .card {
-    padding: 20px 18px;
-  }
-
-  .card__head {
-    margin-bottom: 26px;
-  }
-
-  .feature {
-    padding: 20px 18px;
-  }
-
-  .feature__meta {
-    gap: 6px 0;
-    flex-direction: column;
-  }
-
   .step {
     grid-template-columns: 38px minmax(0, 1fr);
     gap: 12px;
@@ -2233,7 +1983,6 @@ button {
 
 @media (max-width: 560px) {
   .split,
-  .feature__grid,
   .about__grid {
     grid-template-columns: minmax(0, 1fr);
   }

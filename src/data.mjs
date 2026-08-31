@@ -13,7 +13,7 @@ export const site = {
   description:
     'Web developer and designer. I take businesses with no website — or a website that is quietly losing them customers — and build them one that works: fast, bilingual, and made for how people actually buy.',
   ogDescription:
-    'Cafés, storefronts and retail brands. I replace the missing website, or the bad one, with something built for how people actually buy.',
+    'Cafés, roasters, storefronts and retail across Egypt. I replace the missing website, or the bad one, with something built for how people actually buy.',
   url: 'https://ahmed-ramadan.vercel.app',
   locale: 'en',
   phone: '+20 122 156 2446',
@@ -30,7 +30,6 @@ export const site = {
 export const nav = [
   { id: 'capabilities', label: 'Services' },
   { id: 'work', label: 'Work' },
-  { id: 'brands', label: 'Brands' },
   { id: 'about', label: 'About' },
 ];
 
@@ -41,7 +40,7 @@ export const hero = {
     { k: 'Status', v: 'Taking new projects' },
     { k: 'Local time', v: '—:—:—', clock: true },
     { k: 'Discipline', v: 'Design · Build · Launch' },
-    { k: 'Live builds', v: '12 sites · 4 sectors' },
+    { k: 'Live builds', v: '8 sites · 4 sectors' },
   ],
 };
 
@@ -61,7 +60,7 @@ export const position = {
   lead: 'A website is not a brochure. It is the first employee your customer ever meets — and most small businesses have one that is either missing entirely or asleep at the desk.',
   body: 'I have spent this year rebuilding exactly that: cafés whose only address was an Instagram bio, a sportswear shop losing orders to a form nobody could read on a phone, a clothing store whose site took eleven seconds to show a product. Every one of them got a site designed from the one true thing about that business — not from a template with their logo dropped in. Four of my clients are cafés, and no two of their sites look remotely alike, because they are not selling the same thing.',
   stats: [
-    { v: '12', k: 'Sites designed and<br>built end to end' },
+    { v: '8', k: 'Sites designed and<br>built end to end' },
     { v: '2', k: 'Languages on every<br>build — Arabic and English' },
     { v: '0', k: 'Trackers, and no<br>monthly platform fee' },
     { v: '100%', k: 'Hand-built — no template,<br>no page builder' },
@@ -84,13 +83,13 @@ export const capabilities = [
   {
     n: '03',
     title: 'Stores & Ordering',
-    body: 'Storefronts that finish the sale: cart, checkout, delivery zones and stock. Built for how people here really pay — cash on delivery, Instapay, wallets, KNET, card — and for the ones who would rather just send a WhatsApp message.',
+    body: 'Storefronts that finish the sale: cart, checkout, delivery zones and stock. Built for how people here really pay — cash on delivery, Instapay, wallets and card — and for the ones who would rather just send a WhatsApp message.',
     tags: ['WooCommerce', 'Next.js commerce', 'Paymob · Instapay', 'WhatsApp orders'],
   },
   {
     n: '04',
     title: 'Brand & Bilingual Content',
-    body: 'The identity and the words, not just the page. Real Egyptian and Gulf Arabic rather than translated textbook copy, with a genuine right-to-left flip and a typeface chosen to sit beside the Latin one.',
+    body: 'The identity and the words, not just the page. Real Egyptian Arabic rather than translated textbook copy, with a genuine right-to-left flip and a typeface chosen to sit beside the Latin one.',
     tags: ['Identity', 'Tone of voice', 'AR / EN copy', 'True RTL'],
   },
 ];
@@ -226,59 +225,6 @@ export const work = [
   },
 ];
 
-export const brands = {
-  lede: 'Some clients need more than a page. Identity, voice, storefront and the software underneath, built as one thing rather than four separate briefs — and kept building afterwards.',
-  feature: {
-    href: 'https://qxmedia.sa/',
-    eyebrow: 'Ongoing · Riyadh, KSA',
-    name: 'QX Media',
-    body: 'A Saudi marketing house with an audience in two languages and a site that had to prove it. I built the bilingual Arabic/English presence on a custom WordPress theme — no bought template — along with the brand system and the tone of voice running through everything they publish. Still building with them.',
-    tags: ['Web design', 'Custom WordPress', 'Bilingual AR/EN', 'Brand system', 'Content', 'SEO'],
-    statsLabel: 'What the brand runs at today',
-    stats: [
-      { v: '120+', k: 'Clients across KSA & the Gulf' },
-      { v: '38M+', k: 'Ad impressions a year' },
-      { v: '4.6x', k: 'Average return on ad spend' },
-      { v: '96%', k: 'Client retention' },
-    ],
-    meta: ['Role — Web design & development', 'Build — WordPress, custom theme', 'Languages — AR / EN'],
-    note: 'Certified partner of Google, Meta, TikTok and Snap.',
-  },
-  collection: {
-    name: 'The 965 Collection',
-    meta: 'Kuwait · three storefronts, one group · Arabic-first',
-    items: [
-      {
-        href: 'https://965toys.com',
-        eyebrow: 'Toys & play',
-        mark: '965',
-        markAccent: 'toys',
-        body: 'An Arabic-first toy store for Kuwait: 25+ categories, shop-by-age from 0 to 9+, and fourteen licensed brands. KNET or cash on delivery, 24-hour nationwide delivery, and ordering straight through WhatsApp.',
-        tags: ['WooCommerce', 'Shop by age', 'KNET · COD', 'WhatsApp'],
-        domain: '965toys.com',
-      },
-      {
-        href: 'https://965gym.com',
-        eyebrow: 'Fitness equipment',
-        mark: '965',
-        markAccent: 'gym',
-        body: 'Home and commercial fitness: racks, weights and flooring, martial-arts gear, cardio and smart trainers. Ten category groups, plus a gym design and fit-out service with certified warranty.',
-        tags: ['WooCommerce', '10 categories', 'Gym fit-out', 'Warranty'],
-        domain: '965gym.com',
-      },
-      {
-        href: 'https://965play.com',
-        eyebrow: 'Gaming & PC',
-        mark: '965',
-        markAccent: 'play',
-        body: 'PlayStation, Xbox and Nintendo alongside custom gaming PC builds — components, peripherals, monitors, game cards and collectibles. Bilingual storefront with Google sign-in and live configuration.',
-        tags: ['Custom builds', 'Bilingual', 'Google auth', 'Wishlist'],
-        domain: '965play.com',
-      },
-    ],
-  },
-};
-
 export const process = [
   {
     n: '01',
@@ -306,7 +252,7 @@ export const about = {
   lead: "I'm Ahmed — I build the website the business was told it did not need.",
   paragraphs: [
     'Web development and web design is what I studied and what I do, and I do both halves on purpose. A designer who cannot build it hands over a picture; a developer who cannot design it builds whatever the picture said. Doing both means the idea survives all the way to the thing your customer loads on their phone.',
-    'Most of my clients are small businesses in Egypt and the Gulf — cafés, a roaster, a sportswear shop, a clothing store, a fashion label, a marketing house in Riyadh and three storefronts in Kuwait. Almost none of them arrived with a working website. Several arrived with something worse than nothing: a page that loaded slowly, broke on a phone, and quietly told people the business was closed.',
+    'My clients are small businesses in Egypt — four cafés, a coworking space, a sportswear shop, a clothing store and a fashion label. Almost none of them arrived with a working website. Several arrived with something worse than nothing: a page that loaded slowly, broke on a phone, and quietly told people the business was closed.',
     'So the standard I hold is simple and a little unfashionable. Every page is written by hand. Every one works in Arabic and English with a real right-to-left flip, not a translated copy. Nothing depends on a plugin that expires or a platform that raises its price. When I hand a site over, it keeps running — and the person who owns it can change the menu without asking me.',
   ],
   quote:
@@ -363,7 +309,7 @@ export const stack = [
       'WordPress · WooCommerce',
       'Next.js commerce',
       'Prisma · PostgreSQL',
-      'Paymob · Instapay · KNET',
+      'Paymob · Instapay · COD',
       'Cart, checkout & shipping',
       'Admin dashboards',
     ],

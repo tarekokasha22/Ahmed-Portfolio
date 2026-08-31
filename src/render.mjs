@@ -6,7 +6,6 @@ import {
   position,
   capabilities,
   work,
-  brands,
   process,
   about,
   stack,
@@ -312,81 +311,12 @@ const workSection = () => `<section class="section section--dark" id="work">
   </div>
 </section>`;
 
-/* ------------------------------------------------------------------ brands */
-
-const brandsSection = () => `<section class="section" id="brands">
-  <div class="shell">
-    <div class="head head--tight" data-reveal>
-      <h2 class="head__title" data-wipe>Brands, end to end</h2>
-      <span class="eyebrow"><span class="eyebrow__n">04</span> — Presence &amp; partnership</span>
-    </div>
-    <p class="brands__lede" data-reveal>${esc(brands.lede)}</p>
-
-    <a class="panel feature" href="${esc(brands.feature.href)}" target="_blank" rel="noopener" data-reveal
-       aria-label="${esc(brands.feature.name)} — opens in a new tab">
-      <div class="feature__grid">
-        <div>
-          <div class="feature__head">
-            <span class="feature__eyebrow">${esc(brands.feature.eyebrow)}</span>
-            <span class="panel__arrow" aria-hidden="true">↗</span>
-          </div>
-          <h3 class="feature__name">${esc(brands.feature.name)}</h3>
-          <p class="feature__body">${esc(brands.feature.body)}</p>
-          ${tags(brands.feature.tags, 'tag tag--wide')}
-        </div>
-        <div>
-          <div class="feature__stats-label">${esc(brands.feature.statsLabel)}</div>
-          <div class="feature__stats">
-            ${brands.feature.stats
-              .map(
-                (s) => `<div class="feature__stat">
-              <div class="feature__stat-v" data-count>${esc(s.v)}</div>
-              <div class="feature__stat-k">${esc(s.k)}</div>
-            </div>`
-              )
-              .join('\n            ')}
-          </div>
-          <div class="feature__meta">${brands.feature.meta
-            .map((m) => `<span>${esc(m)}</span>`)
-            .join('')}</div>
-          <div class="feature__note">${esc(brands.feature.note)}</div>
-        </div>
-      </div>
-    </a>
-
-    <div class="collection__head" data-reveal>
-      <h3 class="collection__title">${esc(brands.collection.name)}</h3>
-      <span class="collection__meta">${esc(brands.collection.meta)}</span>
-    </div>
-
-    <div class="collection__grid">
-      ${brands.collection.items
-        .map(
-          (c) => `<a class="panel card" href="${esc(c.href)}" target="_blank" rel="noopener" data-reveal
-        aria-label="${esc(c.mark + c.markAccent)} — opens in a new tab">
-        <div class="card__head">
-          <span class="card__eyebrow">${esc(c.eyebrow)}</span>
-          <span class="panel__arrow card__arrow" aria-hidden="true">↗</span>
-        </div>
-        <div class="card__mark">${esc(c.mark)}<span class="card__mark-accent">${esc(
-            c.markAccent
-          )}</span></div>
-        <p class="card__body">${esc(c.body)}</p>
-        <div class="card__tags">${tags(c.tags, 'tag tag--wide tag--dark')}</div>
-        <div class="card__domain">${esc(c.domain)}</div>
-      </a>`
-        )
-        .join('\n      ')}
-    </div>
-  </div>
-</section>`;
-
 /* ------------------------------------------------------------------ method */
 
 const processSection = () => `<section class="section section--rule">
   <div class="split">
     <div class="split__label" data-reveal>
-      <span><span class="eyebrow__n">05</span> — Method</span>
+      <span><span class="eyebrow__n">04</span> — Method</span>
       <h2 class="split__heading" data-wipe>How the work<br>actually goes</h2>
     </div>
     <div class="process">
@@ -462,7 +392,7 @@ const aboutSection = () => `<section class="section section--dark" id="about">
   <div class="shell">
     <div class="head" data-reveal>
       <h2 class="head__title" data-wipe>About</h2>
-      <span class="eyebrow"><span class="eyebrow__n">06</span> — Egypt · Working remote</span>
+      <span class="eyebrow"><span class="eyebrow__n">05</span> — Egypt · Working remote</span>
     </div>
     <div class="about__grid">
       <div data-reveal>
@@ -538,7 +468,7 @@ const contactSection = () => `<section class="contact" id="contact">
   <div class="contact__inner">
     <div class="contact__eyebrow" data-reveal>
       <span class="dot"></span>
-      <span><span class="eyebrow__n">07</span> — ${esc(contact.eyebrow)}</span>
+      <span><span class="eyebrow__n">06</span> — ${esc(contact.eyebrow)}</span>
     </div>
     <h2 class="contact__title" data-reveal data-wipe>${esc(
       contact.headline
@@ -617,8 +547,6 @@ ${positionSection()}
 ${capabilitiesSection()}
 
 ${workSection()}
-
-${brandsSection()}
 
 ${processSection()}
 

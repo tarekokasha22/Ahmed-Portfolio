@@ -63,7 +63,7 @@ background tab, and renders one static frame under `prefers-reduced-motion`.
 
 ## Editing content
 
-Everything is in `src/data.mjs` — headline, projects, services, brands, method,
+Everything is in `src/data.mjs` — headline, projects, services, method,
 about, stack, contact. Add an entry to the `work` array and it renders with the
 row layout, hover choreography and stat panel already wired.
 

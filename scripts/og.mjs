@@ -227,7 +227,7 @@ p{margin-top:24px;max-width:27ch;font:300 21px/1.45 'Space Grotesk',sans-serif;c
 </div>
 <div class="strip">
   <span>Web Design</span><span>Front-End</span><span>Storefronts</span>
-  <span>12 sites live</span>
+  <span>8 sites live</span>
 </div>
 </body></html>`;
 }

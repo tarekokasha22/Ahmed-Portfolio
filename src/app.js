@@ -336,7 +336,7 @@
 
   function setupScroll() {
     var bar = $('[data-progress]');
-    var ids = ['capabilities', 'work', 'brands', 'about'];
+    var ids = ['capabilities', 'work', 'about'];
     var links = ids
       .map(function (id) {
         return [id, $('.masthead__nav a[href="#' + id + '"]')];
