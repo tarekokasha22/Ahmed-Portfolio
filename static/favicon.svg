@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ahmed Ramadan">
+  <rect width="64" height="64" fill="#0E0E0F"/>
+  <path d="M12 50h40" stroke="#1466FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M25 16 13 29l12 13M39 16l12 13-12 13" stroke="#EDE9E2" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

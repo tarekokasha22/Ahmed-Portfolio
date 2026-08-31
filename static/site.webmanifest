@@ -1,0 +1,15 @@
+{
+  "name": "Ahmed Ramadan — Web Developer & Designer",
+  "short_name": "Ahmed Ramadan",
+  "description": "Web design and development for businesses with no website, or one that is losing them customers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#EDE9E2",
+  "theme_color": "#EDE9E2",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

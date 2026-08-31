@@ -1,0 +1,18 @@
+{
+  "name": "ahmed-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Ahmed Ramadan — Web Developer & Designer",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --serve",
+    "og": "node scripts/og.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "author": "Ahmed Ramadan",
+  "license": "UNLICENSED"
+}
