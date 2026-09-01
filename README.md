@@ -13,7 +13,7 @@ shipped page to a single request path and the build to under a second.
 ## Running locally
 
 ```bash
-git clone https://github.com/tarekokasha22/Ahmed-Portfolio.git
+git clone https://github.com/tarekokashha/Ahmed-Portfolio.git
 cd Ahmed-Portfolio
 npm install
 npm run build
